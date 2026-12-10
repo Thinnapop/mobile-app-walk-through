@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Namo World',
+      title: 'Namo Shop',
       theme: ThemeData(
         fontFamily: 'maa',
         colorScheme: .fromSeed(seedColor: const Color.fromARGB(255, 30, 94, 45)),
